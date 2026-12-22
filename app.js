@@ -31,3 +31,6 @@ console.log('hello world')
 //then the user can easily install the dependencies
 //by running npm install .
 // Due to this package.json is important
+
+//Nodemon->Automatically restarts the server when code changes.
+//npm->	Package manager for installing dependencies.
