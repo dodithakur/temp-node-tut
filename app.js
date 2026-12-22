@@ -22,6 +22,7 @@ const _=require('lodash');//calling the lodash package
 const items=[1,[2,[3,[3,[4]]]]]
 const newItems=_.flattenDeep(items)// makes the array to be flattened like [1,2,3,4]
 console.log(newItems)
+console.log('hello world')
 
 //So package json allows us to share files with users 
 //without sharing the massive node_modules files the 
