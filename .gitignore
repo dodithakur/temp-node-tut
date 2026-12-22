@@ -1,0 +1,5 @@
+//git ignore is a file which specifies which files 
+//are going to be ignored by the source control here in our case it is 
+//node modules
+
+/node_modules
