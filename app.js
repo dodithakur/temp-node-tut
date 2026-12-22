@@ -23,3 +23,10 @@ const items=[1,[2,[3,[3,[4]]]]]
 const newItems=_.flattenDeep(items)// makes the array to be flattened like [1,2,3,4]
 console.log(newItems)
 
+//So package json allows us to share files with users 
+//without sharing the massive node_modules files the 
+//package json consists of the packages or dependencies(aka files or modules)
+//which the user can install after cloning our repo 
+//then the user can easily install the dependencies
+//by running npm install .
+// Due to this package.json is important
